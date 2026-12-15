@@ -564,6 +564,10 @@ h2 {
     right: 0;
     left: auto;
   }
+
+  #compulsory .modules {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 640px) {
@@ -626,5 +630,23 @@ h2 {
 
   .section li {
     font-size: 0.95rem;
+  }
+
+  #compulsory .modules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  #compulsory .module .label {
+    padding: 12px 8px;
+  }
+
+  #compulsory .label-en,
+  #compulsory .label-zh {
+    overflow-wrap: anywhere;
+  }
+
+  #compulsory .module img {
+    height: clamp(100px, 30vw, 140px);
   }
 }
